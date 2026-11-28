@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.3.3](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.2...v1.3.3) (2026-11-28)
+
+
+### 📦 Build & Dependencies
+
+* **deps-dev:** bump @biomejs/biome from 2.6.6 to 2.6.7 in the npm-development group ([#76](https://github.com/HeikoGr/MMM-Photoprism2/issues/76)) ([19377f4](https://github.com/HeikoGr/MMM-Photoprism2/commit/19377f43a81fc1235606ba10893bac1f99c766dd))
+* **deps-dev:** bump @biomejs/biome from 2.6.7 to 2.6.8 in the npm-development group ([#77](https://github.com/HeikoGr/MMM-Photoprism2/issues/77)) ([4fa73aa](https://github.com/HeikoGr/MMM-Photoprism2/commit/4fa73aa3d93c5ad32bcfa688e9869d5722d50002))
+
+
+### 🔧 Maintenance
+
+* **deps:** bump @biomejs/biome to 2.6.9 and update mmm-shared ([#78](https://github.com/HeikoGr/MMM-Photoprism2/issues/78)) ([d387a2a](https://github.com/HeikoGr/MMM-Photoprism2/commit/d387a2adfa4b05c46ed0f686f3a58090103b2c38))
+
 ## [1.3.2](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.1...v1.3.2) (2026-11-15)
 
 
