@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.5](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.4...v1.3.5) (2026-12-15)
+
+
+### 📦 Build & Dependencies
+
+* **deps:** bump the actions group across 1 directory with 2 updates ([#83](https://github.com/HeikoGr/MMM-Photoprism2/issues/83)) ([967b1c0](https://github.com/HeikoGr/MMM-Photoprism2/commit/967b1c07940b0bff178ef7cc4832689571606635))
+
 ## [1.3.4](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.3...v1.3.4) (2026-12-15)
 
 
