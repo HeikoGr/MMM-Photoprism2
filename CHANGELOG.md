@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.4](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.3...v1.3.4) (2026-12-15)
+
+
+### 🔧 Maintenance
+
+* **deps:** bump @biomejs/biome to 2.6.11 and update mmm-shared ([#84](https://github.com/HeikoGr/MMM-Photoprism2/issues/84)) ([c1c33db](https://github.com/HeikoGr/MMM-Photoprism2/commit/c1c33db029ee04d14a5cad17e96bce63829679ff))
+
 ## [1.3.3](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.2...v1.3.3) (2026-11-28)
 
 
