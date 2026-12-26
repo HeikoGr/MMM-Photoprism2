@@ -1,7 +1,9 @@
 name: Dependabot Auto Merge
 
 on:
-  pull_request_target:
+  # Not pull_request_target: GitHub blocks that event in public repositories by default since
+  # December 2026. The permissions below give the Dependabot run its write access.
+  pull_request:
     types:
       - opened
       - synchronize
