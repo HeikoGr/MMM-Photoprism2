@@ -1,10 +1,13 @@
 # Configuration
 
+All options with type, default and allowed values are also in
+[`config.schema.json`](https://github.com/HeikoGr/MMM-Photoprism2/blob/HEAD/config.schema.json) (JSON Schema), for editors and tools.
+
 ## Core Options
 
 | Option | Description | Default |
 | --- | --- | --- |
-| `apiUrl` | PhotoPrism base URL. | `http://localhost:2342` |
+| `apiUrl` | PhotoPrism base URL. | `http://photoprism.local:2342` |
 | `apiKey` | PhotoPrism API key. | `""` |
 | `albumId` | Album ID to draw images from. | `""` |
 | `updateInterval` | How often the displayed image changes, in milliseconds. Picking the next image reuses the cached album listing and costs no HTTP request. | `300000` |
