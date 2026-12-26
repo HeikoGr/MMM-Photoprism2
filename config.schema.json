@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MMM-Photoprism2 configuration",
+  "description": "The config object of the module entry in MagicMirror's config.js.",
+  "type": "object",
+  "required": ["albumId"],
+  "properties": {
+    "apiUrl": { "type": "string", "default": "http://photoprism.local:2342", "description": "PhotoPrism base URL." },
+    "apiKey": { "type": "string", "default": "", "description": "PhotoPrism API key." },
+    "albumId": { "type": "string", "default": "", "description": "ID of the album to draw images from." },
+    "updateInterval": {
+      "type": "number",
+      "default": 300000,
+      "description": "How often the displayed image changes, in milliseconds. Values below 30000 are raised to 30000."
+    },
+    "albumIndexTtl": {
+      "type": "number",
+      "minimum": 0,
+      "default": 3600000,
+      "description": "How long a cached album listing is reused, in milliseconds."
+    },
+    "backgroundRefresh": {
+      "type": "boolean",
+      "default": true,
+      "description": "Keep rotating images while the module is hidden (e.g. under MMM-Carousel)."
+    },
+    "quietHours": {
+      "type": ["object", "null"],
+      "default": null,
+      "description": "Optional window without any polling, e.g. { from: \"23:00\", to: \"06:00\" }.",
+      "required": ["from", "to"],
+      "properties": {
+        "from": { "type": ["string", "number"], "description": "Start as \"HH:MM\" or as an hour." },
+        "to": { "type": ["string", "number"], "description": "End as \"HH:MM\" or as an hour." }
+      }
+    },
+    "fadeSpeed": { "type": "number", "minimum": 0, "default": 1000, "description": "Fade duration in milliseconds." },
+    "maxWidth": {
+      "type": "string",
+      "default": "100%",
+      "description": "Maximum width of this instance, any CSS length (e.g. \"40vw\")."
+    },
+    "maxHeight": {
+      "type": "string",
+      "default": "100%",
+      "description": "Maximum height of this instance, any CSS length (e.g. \"50vh\")."
+    },
+    "useThumbnails": {
+      "type": "boolean",
+      "default": true,
+      "description": "Request PhotoPrism thumbnails instead of full-size images."
+    },
+    "thumbnailSize": {
+      "type": "string",
+      "default": "auto",
+      "description": "Thumbnail size such as \"fit_1920\" or \"tile_500\", or \"auto\" to fit the browser window."
+    },
+    "preloadInBrowser": {
+      "type": "boolean",
+      "default": true,
+      "description": "Preload the next image in the browser cache."
+    },
+    "logLevel": {
+      "type": ["string", "null"],
+      "enum": ["none", "error", "warn", "info", "debug", null],
+      "default": null,
+      "description": "Narrows MagicMirror's global logLevel for this module. Unset means the global level alone."
+    }
+  }
+}
