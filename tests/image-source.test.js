@@ -129,3 +129,42 @@ test("an image carries only what the frontend reads", async (t) => {
 
   assert.deepEqual(Object.keys(await source.next("i4")).sort(), ["location", "path", "thumbnailBase", "title"]);
 });
+
+// With `merged=true` PhotoPrism counts files, not photos: a full page of 1000
+// files holds fewer entries, and only the X-Count header tells it is full.
+function filePage(uids, fileCount) {
+  return {
+    ...listing(uids.map((uid) => ({ UID: uid, Files: [{ Hash: `h_${uid}` }] }))),
+    headers: new Map([
+      ["x-preview-token", "pt"],
+      ["x-count", String(fileCount)],
+    ]),
+  };
+}
+
+test("a page full of files is not the last one, even with fewer photos", async (t) => {
+  const offsets = [];
+  // p2 has files on both sides of the page border and is listed twice.
+  const pages = [filePage(["p1", "p2"], 1000), filePage(["p2", "p3"], 3)];
+  t.mock.method(globalThis, "fetch", async (url) => {
+    offsets.push(new URL(url).searchParams.get("offset"));
+    return pages.shift();
+  });
+
+  const { photos } = await fetchAlbumListing(config);
+  assert.deepEqual(offsets, ["0", "1000"]);
+  assert.deepEqual(
+    photos.map((photo) => photo.UID),
+    ["p1", "p2", "p3"],
+  );
+});
+
+test("without the X-Count header the number of photos decides", async (t) => {
+  const fullPage = Array.from({ length: 1000 }, (_, i) => ({ UID: `p${i}`, Files: [{ Hash: `h${i}` }] }));
+  const pages = [listing(fullPage), listing([{ UID: "last", Files: [{ Hash: "h" }] }])];
+  const fetchMock = t.mock.method(globalThis, "fetch", async () => pages.shift());
+
+  const { photos } = await fetchAlbumListing(config);
+  assert.equal(fetchMock.mock.callCount(), 2);
+  assert.equal(photos.length, 1001);
+});

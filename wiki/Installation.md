@@ -12,7 +12,7 @@
 cd ~/MagicMirror/modules
 git clone https://github.com/HeikoGr/MMM-Photoprism2.git
 cd MMM-Photoprism2
-npm install
+npm ci --omit=dev
 ```
 
 Continue with [Quick Start](Quick-Start).

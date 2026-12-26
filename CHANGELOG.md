@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.1](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.4.0...v1.4.1) (2026-12-26)
+
+
+### 🐛 Fixes
+
+* **photos:** list albums completely when photos have several files ([#94](https://github.com/HeikoGr/MMM-Photoprism2/issues/94)) ([b2ce08f](https://github.com/HeikoGr/MMM-Photoprism2/commit/b2ce08f88c5bac0126f61f327dfe7d6ae7ca0fa7))
+
+
+### 📚 Documentation
+
+* use npm ci in the wiki install and update steps ([#96](https://github.com/HeikoGr/MMM-Photoprism2/issues/96)) ([bc2695c](https://github.com/HeikoGr/MMM-Photoprism2/commit/bc2695c872fcb4dc7d01c7bd43e7ac4e0456fd9b))
+
 ## [1.4.0](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.5...v1.4.0) (2026-12-26)
 
 
