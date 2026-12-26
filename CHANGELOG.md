@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.4.0](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.5...v1.4.0) (2026-12-26)
+
+
+### 🔌 Features
+
+* add config.schema.json ([#89](https://github.com/HeikoGr/MMM-Photoprism2/issues/89)) ([9371128](https://github.com/HeikoGr/MMM-Photoprism2/commit/9371128c969d6c39150eda8e97dce278d98757de))
+
+
+### 📦 Build & Dependencies
+
+* **deps:** bump googleapis/release-please-action from 5.0.2 to 5.0.3 in the actions group ([#90](https://github.com/HeikoGr/MMM-Photoprism2/issues/90)) ([47b1112](https://github.com/HeikoGr/MMM-Photoprism2/commit/47b11129a730d6af0fbd279dae6258d17a15ae52))
+
+
+### 🔧 Tooling
+
+* run dependabot auto merge on pull_request ([#92](https://github.com/HeikoGr/MMM-Photoprism2/issues/92)) ([366ec37](https://github.com/HeikoGr/MMM-Photoprism2/commit/366ec37e48b88e8ec6dc7c3d364252122553347a))
+
 ## [1.3.5](https://github.com/HeikoGr/MMM-Photoprism2/compare/v1.3.4...v1.3.5) (2026-12-15)
 
 
